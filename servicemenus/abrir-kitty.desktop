@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Service
+MimeType=inode/directory;
+X-KDE-Priority=TopLevel
+Actions=abrirKitty
+
+[Desktop Action abrirKitty]
+Name=Abrir Kitty aqui
+Icon=utilities-terminal
+Exec=kitty --directory %f
+

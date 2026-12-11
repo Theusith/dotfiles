@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Service
+MimeType=all/allfiles;
+X-KDE-Priority=TopLevel
+Actions=enviarBlueman
+
+[Desktop Action enviarBlueman]
+Name=Enviar via Bluetooth (DEDO AZUL)
+Icon=preferences-system-bluetooth
+Exec=blueman-sendto %F
