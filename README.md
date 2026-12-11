@@ -10,8 +10,10 @@ Minhas configurações do Arch Linux com KDE Plasma.
 
 ## Como instalar
 
-Os arquivos ficam nesta pasta e são ligados aos locais originais com links simbólicos:
+    git clone git@github.com:Theusith/dotfiles.git ~/dotfiles
+    ~/dotfiles/install.sh
 
-    ln -s ~/dotfiles/bashrc ~/.bashrc
-    ln -s ~/dotfiles/kitty ~/.config/kitty
-    ln -s ~/dotfiles/servicemenus ~/.local/share/kio/servicemenus
+O script instala as dependências com o pacman e cria links simbólicos
+dos arquivos deste repositório para os locais que cada programa espera
+(`~/.bashrc`, `~/.config/...`). Se já existir um arquivo no lugar,
+ele é renomeado para `.bak` antes, então nada é perdido.
