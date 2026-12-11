@@ -7,10 +7,13 @@
 
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
+source /usr/share/git/completion/git-prompt.sh
 eval "$(starship init bash)"
+eval "$(zoxide init bash)"
 
 alias atualizar='sudo pacman -Syu'
 alias ll='ls -lah'
+export EDITOR="kate -b"
 
 limpar() {
     local orfaos
@@ -22,7 +25,7 @@ limpar() {
     fi
 }
 # Boas-vindas
-figlet -f slant "Bem-vindo, Cite" | lolcat
+figlet -f slant "Bem-vindo, C ite" | lolcat
 fastfetch
 
 
