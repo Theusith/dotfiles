@@ -40,5 +40,6 @@ link fastfetch     "$HOME/.config/fastfetch"
 link yazi          "$HOME/.config/yazi"
 link starship.toml "$HOME/.config/starship.toml"
 link servicemenus  "$HOME/.local/share/kio/servicemenus"
+link inputrc       "$HOME/.inputrc"
 
 echo "Pronto! Abra um terminal novo."
