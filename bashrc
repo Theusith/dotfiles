@@ -7,7 +7,6 @@
 
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
-source /usr/share/git/completion/git-prompt.sh
 eval "$(starship init bash)"
 
 alias atualizar='sudo pacman -Syu'
