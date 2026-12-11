@@ -1,0 +1,6 @@
+[Unit]
+Description=Verifica atualizações do pacman
+
+[Service]
+Type=oneshot
+ExecStart=%h/dotfiles/scripts/checar-atualizacoes.sh
