@@ -7,7 +7,7 @@ DOTFILES="$HOME/dotfiles"
 # ---------- Dependências ----------
 PACOTES=(
     kitty starship zoxide yazi fzf fd ripgrep
-    fastfetch figlet lolcat blueman kate ttf-hack-nerd
+    fastfetch figlet lolcat blueman kate ttf-hack-nerd pacman-contrib fakeroot
 )
 
 echo "Instalando pacotes..."
@@ -41,5 +41,12 @@ link yazi          "$HOME/.config/yazi"
 link starship.toml "$HOME/.config/starship.toml"
 link servicemenus  "$HOME/.local/share/kio/servicemenus"
 link inputrc       "$HOME/.inputrc"
+
+mkdir -p "$HOME/.config/systemd/user"
+link systemd/checar-atualizacoes.service "$HOME/.config/systemd/user/checar-atualizacoes.service"
+link systemd/checar-atualizacoes.timer   "$HOME/.config/systemd/user/checar-atualizacoes.timer"
+
+systemctl --user daemon-reload
+systemctl --user enable --now checar-atualizacoes.timer
 
 echo "Pronto! Abra um terminal novo."
