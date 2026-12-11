@@ -1,0 +1,6 @@
+[mgr]
+show_hidden    = true          # mostra arquivos com ponto (seus dotfiles!)
+sort_by        = "natural"     # "arquivo2" vem antes de "arquivo10"
+sort_dir_first = true          # pastas antes de arquivos
+linemode       = "size"        # mostra o tamanho ao lado de cada item
+ratio          = [1, 4, 3]     # largura das colunas: pai, atual, prévia
