@@ -8,7 +8,7 @@
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
 source /usr/share/git/completion/git-prompt.sh
-PS1='\[\e[1;32m\]\u@\h\[\e[0m\] \[\e[1;34m\]\w\[\e[0m\]\[\e[33m\]$(__git_ps1 " (%s)")\[\e[0m\]\n\$ '
+eval "$(starship init bash)"
 
 alias atualizar='sudo pacman -Syu'
 alias ll='ls -lah'
@@ -25,3 +25,12 @@ limpar() {
 # Boas-vindas
 figlet -f slant "Bem-vindo, Cite" | lolcat
 fastfetch
+
+
+function y() {
+	local tmp cwd; tmp="$(mktemp -t "yazi-cwd.XXXXXX")"
+	command yazi "$@" --cwd-file="$tmp"
+	IFS= read -r -d '' cwd < "$tmp"
+	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd" || builtin true
+	command rm -f -- "$tmp"
+}
