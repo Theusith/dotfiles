@@ -22,3 +22,6 @@ limpar() {
         echo "Nenhum pacote órfão pra remover."
     fi
 }
+# Boas-vindas
+figlet -f slant "Bem-vindo, Cite" | lolcat
+fastfetch
